@@ -1,0 +1,21 @@
+{
+  "capital-studio": {
+    "name": "Capital Studio",
+    "url": "https://capitalstudio.pe/",
+    "email": "hola@capitalstudio.pe",
+    "phone": "955 253 221",
+    "tel": "+51955253221",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://capitalstudio.pe/",
+        "icon": "fa-solid fa-globe"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/capitalstudio.pe/",
+        "icon": "fa-brands fa-facebook-f"
+      }
+    ]
+  }
+}

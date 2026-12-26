@@ -1,0 +1,32 @@
+{
+  "education": [
+    {
+      "title": "Software Engineering",
+      "place": "UTP",
+      "period": "In progress",
+      "text": "Currently studying."
+    },
+    {
+      "title": "Technical degree in Web Design and Development",
+      "place": "",
+      "period": "2021 to 2024",
+      "text": "Completed. Foundation in web design, HTML, CSS, JavaScript and PHP."
+    }
+  ],
+  "work": [
+    {
+      "title": "Front End Developer",
+      "place": "Capital Studio",
+      "agency": "capital-studio",
+      "period": "",
+      "text": "Marketing agency in Peru. I built websites for the agency's clients: e-commerce stores, corporate sites and a dynamic blog, working with HTML, CSS, JavaScript, WordPress, WooCommerce, Shopify and PHP.",
+      "projects": [
+        "just-for-you",
+        "glossy-space",
+        "utopia-peruvian-cuisine",
+        "acuapesca",
+        "facturactiva"
+      ]
+    }
+  ]
+}

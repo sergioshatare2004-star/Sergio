@@ -1,0 +1,258 @@
+[
+  {
+    "id": "just-for-you",
+    "name": "Just For You",
+    "featured": true,
+    "type": "E-commerce",
+    "summary": "Online store for a young women's fashion brand.",
+    "description": "The company needed a virtual store to sell online. I coded the complete layout of the site on top of WordPress and WooCommerce, from the navigation and filters to the product grid and the floating WhatsApp contact button.",
+    "challenge": "The product detail page. It had to present the gallery, options and purchase flow clearly inside WooCommerce's structure.",
+    "role": "Front End Developer (complete layout)",
+    "platform": "WordPress + WooCommerce",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "image": "assets/img/projects/just-for-you/cover.png",
+    "url": "https://justforyouonline.com/",
+    "repo": "",
+    "agency": "capital-studio",
+    "problem": "The company needed a virtual store to sell its young women's fashion online.",
+    "did": [
+      "Coded the complete layout of the site",
+      "Built the navigation, category menu and filter bar (stock, price, color, size)",
+      "Designed the product grid with wishlist buttons",
+      "Solved the layout of the product detail page",
+      "Added the floating WhatsApp contact button"
+    ],
+    "gallery": [
+      {
+        "src": "assets/img/projects/just-for-you/01.jpg",
+        "caption": "Header, category menu and filter bar",
+        "wide": true
+      },
+      {
+        "src": "assets/img/projects/just-for-you/02.jpg",
+        "caption": "Product cards with wishlist buttons"
+      },
+      {
+        "src": "assets/img/projects/just-for-you/03.jpg",
+        "caption": "More products in the grid"
+      },
+      {
+        "src": "assets/img/projects/just-for-you/04.jpg",
+        "caption": "Product card close-up"
+      },
+      {
+        "src": "assets/img/projects/just-for-you/05.jpg",
+        "caption": "Floating WhatsApp contact button"
+      }
+    ]
+  },
+  {
+    "id": "glossy-space",
+    "name": "Glossy Space",
+    "featured": true,
+    "type": "E-commerce",
+    "summary": "Shopify store for a US-style women's fashion brand.",
+    "description": "The goal was to improve the brand's digital presence with a more refined design. I worked on the front end and the Shopify theme, with small changes in Liquid templates.",
+    "challenge": "The product detail page: thumbnail gallery with arrows, color swatches, size buttons, a prominent add to bag button and accordions for details and returns.",
+    "role": "Front End Developer",
+    "platform": "Shopify",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Liquid"
+    ],
+    "image": "assets/img/projects/glossy-space/cover.png",
+    "url": "https://glossyspace.com/",
+    "repo": "",
+    "agency": "capital-studio",
+    "problem": "The brand needed a stronger digital presence through a better design.",
+    "did": [
+      "Laid out the product detail page",
+      "Built the thumbnail gallery with previous and next arrows",
+      "Styled the color swatches and size buttons",
+      "Designed a prominent add to bag button with estimated delivery",
+      "Created accordions for product details and returns",
+      "Made small adjustments in Liquid templates"
+    ],
+    "gallery": [
+      {
+        "src": "assets/img/projects/glossy-space/01.jpg",
+        "caption": "Header and category navigation",
+        "wide": true
+      },
+      {
+        "src": "assets/img/projects/glossy-space/02.jpg",
+        "caption": "Product gallery with thumbnails and arrows"
+      },
+      {
+        "src": "assets/img/projects/glossy-space/03.jpg",
+        "caption": "Price, rating and payment options"
+      },
+      {
+        "src": "assets/img/projects/glossy-space/04.jpg",
+        "caption": "Color swatches, size buttons and add to bag"
+      },
+      {
+        "src": "assets/img/projects/glossy-space/05.jpg",
+        "caption": "Accordions for product details and returns"
+      }
+    ]
+  },
+  {
+    "id": "utopia-peruvian-cuisine",
+    "name": "Utopia Peruvian Cuisine",
+    "featured": true,
+    "type": "E-commerce",
+    "summary": "Online ordering for a Peruvian restaurant in the United States.",
+    "description": "An ordering site for Peruvian food, serving local orders within the United States. I built the front end, including the full-screen hero slider that opens the site.",
+    "challenge": "The main hero slider: a full-screen composition with a large dish, floating ingredients, custom previous and next controls and an order button.",
+    "role": "Front End Developer",
+    "platform": "Online ordering",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Swiper.js"
+    ],
+    "image": "assets/img/projects/utopia-peruvian-cuisine/cover.png",
+    "url": "https://utopiaperuviancuisine.com/",
+    "repo": "",
+    "agency": "capital-studio",
+    "problem": "The restaurant needed an online store to take orders for Peruvian food, serving local orders within the United States.",
+    "did": [
+      "Built the front end of the ordering site",
+      "Developed the full-screen hero slider with Swiper.js",
+      "Designed custom previous and next controls",
+      "Composed the hero with floating ingredients and an order button"
+    ],
+    "gallery": [
+      {
+        "src": "assets/img/projects/utopia-peruvian-cuisine/01.jpg",
+        "caption": "Header, language selector and hero headline",
+        "wide": true
+      },
+      {
+        "src": "assets/img/projects/utopia-peruvian-cuisine/02.jpg",
+        "caption": "Hero headline and call to action"
+      },
+      {
+        "src": "assets/img/projects/utopia-peruvian-cuisine/03.jpg",
+        "caption": "Hero composition with floating ingredients"
+      },
+      {
+        "src": "assets/img/projects/utopia-peruvian-cuisine/04.jpg",
+        "caption": "Dish label and order button"
+      },
+      {
+        "src": "assets/img/projects/utopia-peruvian-cuisine/05.jpg",
+        "caption": "Custom previous and next controls"
+      }
+    ]
+  },
+  {
+    "id": "acuapesca",
+    "name": "Acuapesca",
+    "featured": false,
+    "type": "Corporate",
+    "summary": "Informative corporate website for a premium scallop producer.",
+    "description": "The company had an outdated website, both in content and in design. I took part as a full stack developer to renew the site with a cleaner look and up-to-date information, working with HTML, CSS, JavaScript and PHP.",
+    "challenge": "The blog. I built the blog listing page and the individual post page dynamically with PHP, so new articles can be published without touching the layout.",
+    "role": "Full Stack Developer",
+    "platform": "PHP",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PHP"
+    ],
+    "image": "assets/img/projects/acuapesca/cover.png",
+    "url": "https://acuapesca.com/",
+    "repo": "",
+    "agency": "capital-studio",
+    "problem": "The company's website was outdated in both information and design.",
+    "did": [
+      "Renewed the outdated site in content and design",
+      "Built the dynamic blog listing page with PHP",
+      "Built the dynamic single post page with PHP",
+      "Worked on both front end and backend as a full stack developer"
+    ],
+    "gallery": [
+      {
+        "src": "assets/img/projects/acuapesca/01.jpg",
+        "caption": "Menu and language selector over the hero",
+        "wide": true
+      },
+      {
+        "src": "assets/img/projects/acuapesca/02.jpg",
+        "caption": "Brand introduction over the background video"
+      },
+      {
+        "src": "assets/img/projects/acuapesca/03.jpg",
+        "caption": "Full-screen video background"
+      },
+      {
+        "src": "assets/img/projects/acuapesca/04.jpg",
+        "caption": "Coastal footage in the hero"
+      },
+      {
+        "src": "assets/img/projects/acuapesca/05.jpg",
+        "caption": "Sound toggle and WhatsApp button"
+      }
+    ]
+  },
+  {
+    "id": "facturactiva",
+    "name": "Facturactiva",
+    "featured": false,
+    "type": "Corporate",
+    "summary": "Corporate website for a company leading Odoo ERP and electronic invoicing in Peru.",
+    "description": "Facturactiva drives the digital transformation of companies with electronic invoicing, Odoo ERP and SUNAT integration. The site needed a stronger web presence, a better brand image and clearer visuals. I built most of the layout with HTML, CSS and JavaScript.",
+    "challenge": "Building the whole site from scratch, with new design proposals that gave the brand a fresh image.",
+    "role": "Front End Developer (most of the layout)",
+    "platform": "Corporate website",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "image": "assets/img/projects/facturactiva/cover.png",
+    "url": "https://facturactiva.com/",
+    "repo": "",
+    "agency": "capital-studio",
+    "problem": "The company needed a stronger web presence, a better brand image and clearer visuals.",
+    "did": [
+      "Built the whole site from scratch",
+      "Developed most of the layout in HTML, CSS and JavaScript",
+      "Brought new design proposals to refresh the brand image",
+      "Improved the brand's web presence and visuals"
+    ],
+    "gallery": [
+      {
+        "src": "assets/img/projects/facturactiva/01.jpg",
+        "caption": "Navigation and hero headline",
+        "wide": true
+      },
+      {
+        "src": "assets/img/projects/facturactiva/02.jpg",
+        "caption": "Subheading and call to action"
+      },
+      {
+        "src": "assets/img/projects/facturactiva/03.jpg",
+        "caption": "Product and partner logos"
+      },
+      {
+        "src": "assets/img/projects/facturactiva/04.jpg",
+        "caption": "Brand logo and main navigation"
+      },
+      {
+        "src": "assets/img/projects/facturactiva/05.jpg",
+        "caption": "Chat with us widget"
+      }
+    ]
+  }
+]

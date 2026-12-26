@@ -1,0 +1,440 @@
+/* components.css — reusable pieces: buttons, chips, tags, slider, project list, lightbox, cursor */
+
+/* buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border-radius: 99px;
+  border: 1px solid var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform .35s var(--ease), background .3s, color .3s, border-color .3s
+}
+
+.btn.ghost {
+  background: none;
+  color: var(--fg)
+}
+
+.icon-btn {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--fg);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+  transition: transform .35s var(--ease), background .3s, color .3s, border-color .3s
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 40px
+}
+
+.socials {
+  display: flex;
+  gap: 10px
+}
+
+.ctrl {
+  display: flex;
+  gap: 10px;
+  margin-top: 28px;
+  padding-inline: var(--pad)
+}
+
+/* chips and tags */
+.chip {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--mute);
+  padding: 8px 18px;
+  border-radius: 99px;
+  font: inherit;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: background .3s, color .3s, border-color .3s
+}
+
+.chip[aria-pressed=true] {
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg)
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0
+}
+
+.tags li {
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 6px 16px;
+  font-size: .95rem;
+  transition: background .3s, color .3s
+}
+
+/* featured slider (home) */
+.feat {
+  overflow: hidden;
+  border-top: 1px solid var(--line)
+}
+
+.feat .swiper {
+  padding-inline: var(--pad);
+  overflow: visible
+}
+
+.slide {
+  text-decoration: none;
+  display: block
+}
+
+.slide .shot {
+  position: relative;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  transition: opacity .7s var(--ease), transform .7s var(--ease), border-color .3s
+}
+
+.slide .px {
+  width: 120%;
+  height: 100%;
+  margin-left: -10%
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform .8s var(--ease)
+}
+
+.slide h3 {
+  font-size: 1.6rem;
+  letter-spacing: -.03em;
+  margin-top: 16px;
+  line-height: 1.2;
+  transition: transform .4s var(--ease)
+}
+
+.slide h3 span {
+  background: linear-gradient(currentColor, currentColor) 0 100%/0 1px no-repeat;
+  transition: background-size .5s var(--ease);
+  padding-bottom: 2px
+}
+
+.slide p {
+  color: var(--mute)
+}
+
+.slide .go {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--fg);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  transform: scale(0) rotate(-45deg);
+  transition: transform .5s var(--ease)
+}
+
+.sl .swiper-slide:not(.swiper-slide-visible) .shot {
+  opacity: .35;
+  transform: scale(.94)
+}
+
+/* project list (projects page) */
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 32px
+}
+
+.list {
+  border-top: 1px solid var(--line)
+}
+
+.row {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 8px 24px;
+  padding: 28px 20px;
+  margin-inline: -20px;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  transition: color .4s
+}
+
+.row:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--fg);
+  z-index: -1;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform .55s var(--ease)
+}
+
+.row h3 {
+  font-size: clamp(1.8rem, 5vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -.045em;
+  font-weight: 700;
+  transition: padding .3s
+}
+
+.row .meta {
+  color: var(--mute);
+  text-align: right;
+  transition: color .4s
+}
+
+.row .sum {
+  grid-column: 1/-1;
+  color: var(--mute);
+  max-width: 60ch;
+  transition: color .4s
+}
+
+.preview {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 340px;
+  aspect-ratio: 16/10;
+  margin: 0;
+  border: 1px solid var(--fg);
+  pointer-events: none;
+  opacity: 0;
+  z-index: 30;
+  background: var(--bg) center top/cover no-repeat;
+  will-change: transform;
+  transition: opacity .25s
+}
+
+.preview.on {
+  opacity: 1
+}
+
+@media(hover:none), (max-width:820px) {
+  .preview {
+    display: none
+  }
+}
+
+/* lightbox */
+.lb {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  display: grid;
+  place-items: center;
+  padding: 64px 24px 24px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .35s, visibility .35s
+}
+
+.lb {
+  cursor: pointer
+}
+
+.lb.on {
+  opacity: 1;
+  visibility: visible
+}
+
+.lb-in {
+  cursor: default
+}
+
+.lb img {
+  max-width: min(1400px, 100%);
+  max-height: 76vh;
+  border: 1px solid var(--line);
+  transform: scale(.94);
+  transition: transform .55s var(--ease)
+}
+
+.lb.on img {
+  transform: none
+}
+
+.lb p {
+  color: var(--mute);
+  margin-top: 14px;
+  text-align: center
+}
+
+.lb-x {
+  position: absolute;
+  top: 18px;
+  right: 18px
+}
+
+/* custom cursor */
+body.has-cursor,
+body.has-cursor * {
+  cursor: none !important
+}
+
+.cursor,
+.cursor-dot {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0;
+  transition: opacity .3s
+}
+
+body.cur-on .cursor,
+body.cur-on .cursor-dot {
+  opacity: 1
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--fg);
+  box-shadow: 0 0 0 1px var(--bg)
+}
+
+body.cur-lab .cursor-dot {
+  opacity: 0
+}
+
+.cursor span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--fg);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  font-size: .82rem;
+  font-weight: 500;
+  color: var(--bg);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--bg) 40%, transparent);
+  transition: width .4s var(--ease), height .4s var(--ease), background .3s
+}
+
+body.cur-hov .cursor span {
+  width: 64px;
+  height: 64px;
+  background: color-mix(in srgb, var(--fg) 14%, transparent)
+}
+
+body.cur-lab .cursor span {
+  width: 92px;
+  height: 92px;
+  background: var(--fg)
+}
+
+/* hover effects: only for devices with a real pointer (never on touch screens) */
+@media(hover:hover) and (pointer:fine) {
+  .btn:hover {
+    background: var(--bg);
+    color: var(--fg)
+  }
+
+  .btn.ghost:hover {
+    background: var(--fg);
+    color: var(--bg)
+  }
+
+  .icon-btn:hover {
+    background: var(--fg);
+    color: var(--bg);
+    border-color: var(--fg)
+  }
+
+  .chip:not([aria-pressed=true]):hover {
+    border-color: var(--fg);
+    color: var(--fg)
+  }
+
+  .tags li:hover {
+    background: var(--fg);
+    color: var(--bg)
+  }
+
+  .slide:hover .shot {
+    border-color: var(--fg)
+  }
+
+  .slide:hover img {
+    transform: scale(1.08)
+  }
+
+  .slide:hover h3 {
+    transform: translateX(8px)
+  }
+
+  .slide:hover h3 span {
+    background-size: 100% 1px
+  }
+
+  .slide:hover .go {
+    transform: none
+  }
+
+  .row:hover {
+    color: var(--bg)
+  }
+
+  .row:hover:before {
+    transform: scaleY(1);
+    transform-origin: top
+  }
+
+  .row:hover h3 {
+    padding-left: 16px
+  }
+
+  .row:hover .meta,
+  .row:hover .sum {
+    color: var(--bg)
+  }
+}

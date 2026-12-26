@@ -1,0 +1,150 @@
+/* motion.css — entrances, scroll reveals, transitions between states */
+
+/* page in/out and theme change */
+body {
+  animation: pin .7s var(--ease) both
+}
+
+@keyframes pin {
+  from {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+main,
+.site-footer {
+  transition: opacity .3s, transform .3s
+}
+
+body.leaving main,
+body.leaving .site-footer {
+  opacity: 0;
+  transform: translateY(-12px)
+}
+
+.t-anim,
+.t-anim * {
+  transition: background-color .45s, color .45s, border-color .45s !important
+}
+
+/* headline words rise from a mask */
+.w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: .12em;
+  margin-bottom: -.12em
+}
+
+.w>span {
+  display: inline-block;
+  transform: translateY(108%);
+  animation: up .95s var(--ease) forwards;
+  animation-delay: calc(var(--i)*70ms + 120ms)
+}
+
+@keyframes up {
+  to {
+    transform: none
+  }
+}
+
+.status:before {
+  animation: pulse 2.4s infinite
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--mute)
+  }
+
+  70%,
+  100% {
+    box-shadow: 0 0 0 12px transparent
+  }
+}
+
+/* reveal on scroll */
+.rv {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .9s var(--ease) var(--d, 0ms), transform .9s var(--ease) var(--d, 0ms)
+}
+
+.rv.vis {
+  opacity: 1;
+  transform: none
+}
+
+.row.rv {
+  transition: opacity .9s var(--ease) var(--d, 0ms), transform .9s var(--ease) var(--d, 0ms), color .4s
+}
+
+.wipe {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 1.2s cubic-bezier(.7, 0, .2, 1)
+}
+
+.wipe.vis {
+  clip-path: inset(0)
+}
+
+/* project filter */
+.row.in {
+  animation: rise .65s var(--ease) var(--d, 0ms) both
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px)
+  }
+
+  to {
+    opacity: 1;
+    transform: none
+  }
+}
+
+.row.out {
+  opacity: 0 !important;
+  transform: translateY(12px) !important;
+  transition: opacity .22s, transform .22s
+}
+
+/* respect the system "reduce motion" setting: drop entrances, reveals and autoplay; hovers stay smooth */
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto
+  }
+
+  body {
+    animation: none
+  }
+
+  .rv {
+    opacity: 1;
+    transform: none
+  }
+
+  .wipe {
+    clip-path: none
+  }
+
+  .w>span {
+    transform: none;
+    animation: none
+  }
+
+  .status:before {
+    animation: none
+  }
+
+  .row.in {
+    animation: none
+  }
+}

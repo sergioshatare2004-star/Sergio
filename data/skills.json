@@ -1,0 +1,37 @@
+[
+  {
+    "group": "Front end",
+    "items": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Swiper.js",
+      "Font Awesome",
+      "Responsive design",
+      "UI and UX details"
+    ]
+  },
+  {
+    "group": "Platforms",
+    "items": [
+      "WordPress",
+      "WooCommerce",
+      "Shopify"
+    ]
+  },
+  {
+    "group": "Backend",
+    "items": [
+      "PHP",
+      "Liquid (Shopify themes)"
+    ]
+  },
+  {
+    "group": "Project types",
+    "items": [
+      "E-commerce",
+      "Corporate sites",
+      "Landing pages"
+    ]
+  }
+]

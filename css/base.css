@@ -1,0 +1,99 @@
+/* base.css — design tokens, reset, typography, utilities */
+:root {
+  --bg: #000;
+  --fg: #fff;
+  --mute: rgba(255, 255, 255, .58);
+  --line: rgba(255, 255, 255, .2);
+  --pad: clamp(20px, 4vw, 56px);
+  --f: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+[data-theme=light] {
+  --bg: #fff;
+  --fg: #000;
+  --mute: rgba(0, 0, 0, .58);
+  --line: rgba(0, 0, 0, .2)
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0
+}
+
+[hidden] {
+  display: none !important
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  transition: background .3s, color .3s;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  max-width: 100%
+}
+
+a {
+  color: inherit
+}
+
+img {
+  display: block;
+  max-width: 100%
+}
+
+a[href],
+button:not(:disabled),
+[data-cursor] {
+  cursor: pointer
+}
+
+:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 3px
+}
+
+h1 {
+  font-size: clamp(2.8rem, 9.4vw, 8.6rem);
+  line-height: .95;
+  letter-spacing: -.055em;
+  font-weight: 800;
+  max-width: 15ch
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  letter-spacing: -.03em;
+  font-weight: 700
+}
+
+.lead {
+  max-width: 56ch;
+  margin-top: 36px;
+  color: var(--mute);
+  font-size: 1.2rem
+}
+
+.wrap {
+  padding-inline: var(--pad);
+  max-width: 1400px;
+  margin-inline: auto
+}
+
+.mute {
+  color: var(--mute)
+}
+
+.err {
+  padding-block: 80px
+}
